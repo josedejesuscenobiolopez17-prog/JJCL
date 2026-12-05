@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Diccionario.vcxproj" Id="b2494ded-8451-4bb9-8061-0374f8b908d5" />
+</Solution>
